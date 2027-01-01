@@ -1,5 +1,8 @@
 # AI와 함께한 2026년
 
+**최신 개정 이력** · v2.0.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/annual-2026/epub/AI%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%9C-2026%EB%85%84-v2.0.1.epub)
+
+
 **일하는 방식을 다시 짠 한 해** · 김상기 지음
 
 <a href="https://ksangki.github.io/annual-2026/"><img src="cover.png" alt="AI와 함께한 2026년 표지" width="260"></a>
@@ -70,6 +73,3 @@ AI에게 일을 맡기는 법을 한 사람의 책상에서 팀, 조직까지 �
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko). 출처를 밝히면 비상업적으로 자유롭게 나누고 고칠 수 있으며, 고친 결과물에는 같은 라이선스를 적용해야 합니다.
 
 현재 판본: v2.0.1 (2027-01-01)
-
-
-v2.0.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/annual-2026/epub/AI%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%9C-2026%EB%85%84-v2.0.1.epub)
