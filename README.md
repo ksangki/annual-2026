@@ -9,7 +9,7 @@ AI에게 일을 맡기는 법을 한 사람의 책상에서 팀, 조직까지 �
 | 보기 | 내용 |
 |---|---|
 | [웹에서 읽기](https://ksangki.github.io/annual-2026/) | 책 전문. 목차와 검색을 쓸 수 있습니다 |
-| [EPUB 내려받기](https://ksangki.github.io/annual-2026/epub/AI%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%9C-2026%EB%85%84-v2.0.0.epub) | 전자책 앱에서 읽는 파일 |
+| [EPUB 내려받기](https://ksangki.github.io/annual-2026/epub/AI%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%9C-2026%EB%85%84-v2.0.1.epub) | 전자책 앱에서 읽는 파일 |
 | [책 소개](https://ksangki.github.io/annual-2026/about/) | 장별 요지와 저자 소개 |
 | [발표자료](https://ksangki.github.io/annual-2026/presentation/) | 책 내용을 줄인 슬라이드 |
 | [오프닝 영상](https://ksangki.github.io/annual-2026/media/opening.mp4) | 약 1분 30초 |
@@ -69,4 +69,7 @@ AI에게 일을 맡기는 법을 한 사람의 책상에서 팀, 조직까지 �
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko). 출처를 밝히면 비상업적으로 자유롭게 나누고 고칠 수 있으며, 고친 결과물에는 같은 라이선스를 적용해야 합니다.
 
-현재 판본: v2.0.0 (2026-12-21)
+현재 판본: v2.0.1 (2027-01-01)
+
+
+v2.0.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/annual-2026/epub/AI%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%9C-2026%EB%85%84-v2.0.1.epub)
